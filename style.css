@@ -1,0 +1,581 @@
+body{
+   margin: 0;
+   height: auto;
+   width: auto;
+   padding: 0;
+}
+
+*{
+    outline: 1px solid red;
+}
+
+.navbar{
+    position: fixed;
+    width: 100%;
+    height: 15%;
+    display: flex;
+    background-color: azure;
+    padding: 6px;
+    z-index: 1000;
+}
+
+.logosekolah{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    gap: 3px;
+}
+
+.bungkuslogo{
+    width: 70px;
+    height: 70%;
+    margin: 12px;
+}
+
+.bungkuslogo img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.head p{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    margin-top: 27px;
+}
+
+#ungguldalamprestasi{
+    margin-top: 7px;
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+.sidebar{
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+    margin-right: 22px;
+    margin-top: 33px;
+}
+
+@media (max-width:986px){
+    .sidebar{
+        display: none;
+    }
+}
+
+.sidebar a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Beranda{
+    width: 100%;
+    background-color: rgb(0, 157, 255);
+    position: relative;
+}
+
+#Beranda img{
+    width: 100%;
+    height: auto;
+   opacity: 0.07;
+}
+
+@media (max-width:768px){
+    #Beranda img{
+        margin-top: 105px;
+    }
+}
+
+#sekolahunggulan{
+    margin: 0;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 140px;
+    background-color: rgba(240, 248, 255, 0.336);
+    padding: 5px 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    margin-left: 8px;
+    border-radius: 14px;
+    display: flex;
+}
+
+@media (max-width:986px){
+    #sekolahunggulan{
+        display: none;
+    }
+}
+
+.sub{
+    width: 100%;
+    position: absolute;
+    top: 130px;
+}
+
+#wujudkan{
+    color: white;
+    margin-left: 12px;
+    font-size: 46px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#berkomitmen{
+    color: white;
+    font-size: 13px;
+    margin-left: 12px;
+    width: 90%;
+    opacity: 0.5;
+    top: 90px;
+    position: absolute;
+}
+
+@media(max-width:986px){
+    #berkomitmen{
+        position: absolute;
+        top: 140px;
+    }
+    #wujudkan{
+        width: 80%;
+        font-size: 32px;
+        margin-top: 10%;
+    }
+}
+
+.opsi{
+    display: flex;
+    gap: 22px;
+    position: absolute;
+    top: 127px;
+}
+
+@media(max-width:986px){
+    .opsi{
+        position: absolute;
+        top: 187px;
+    }
+}
+
+#Jelajahi{
+    background-color: rgba(0, 106, 198, 0.829);
+    padding:  2px;
+    border-radius: 9px;
+    margin-left: 12px;
+    color: white;
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    box-shadow: 0 3px 2px rgba(0, 0, 0, 0.40);
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 4%;
+}
+
+.opsi :hover{
+    transform: translateY(2px);
+}
+
+#siswa{
+     background-color: rgba(255, 255, 255, 0.37);
+    padding:  2px;
+    border-radius: 9px;
+      color: white;
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 40px;
+    transform: none;
+}
+
+#tentangkami{
+    padding: 5px;
+    background-color: rgba(25, 144, 248, 0.699);
+    color: aliceblue;
+    width: 20%;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 3%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media (max-width:986px){
+    #tentangkami{
+        width: 40%;
+    }
+}
+
+#Mengenal{
+    width: 100%;
+    font-size: 38px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: auto;
+    margin-top: 2.5%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#standar{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.profil{
+    display: flex;
+    width: 95%;
+    height: 40%;
+    gap: 16px;
+    margin-top: 5%;
+}
+
+.profil img{
+    width: 50%;
+    height: 80%;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-left: 5%;
+}
+
+.text{
+    width: 40%;
+    margin-top: 2%;
+    margin-left: 1.5%;
+    margin: auto;
+}
+
+.bungkus{
+    display: flex;
+    gap: 18px;
+}
+
+.tahunpengalaman{
+    background-color: white;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.30);
+    padding: 8px;
+    width: 150px;
+    border-radius: 5px;
+    border: 1px solid rgb(198, 198, 198);
+}
+
+.tahunpengalaman p{
+    margin: 4px;
+    font-family: sans-serif;
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+#tahun{
+    font-size: 17px;
+    color: rgb(83, 43, 226);
+    opacity: 1;
+}
+
+@media (max-width:986px) {
+    .profil{
+        display: block;
+        width: 100%;
+    }
+    .profil img{
+        width: 95%;
+        margin-left: 2.7%;
+    }
+    .text{
+        width: 95%;
+        text-indent: 7px;
+    }
+}
+
+#visimisi{
+    width: 98%;
+    height:300px;
+    padding: 10px;
+    display: flex;
+    margin: auto;
+    background-color: aliceblue;
+    box-shadow: inset,0 -5px 3px rgba(0, 0, 0, 0.30);
+    z-index: 1000;
+}
+
+.visi{
+    width: 27%;
+    height: 220px;
+    background-color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.30);
+    border-radius: 12px;
+    margin-left: 4%;
+    cursor: pointer;
+    margin: auto;
+}
+
+.visi img{
+    width: 100%;
+    height: 40%;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+    margin: 0;
+}
+
+.visi p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 28px;
+    margin: 7px;
+    margin-left: 13px;
+}
+
+#keteranganvisi{
+    font-size: 12px;
+    opacity: 0.3;
+    margin: 15px;
+}
+
+#garis{
+    margin-top: 4%;
+    opacity: 0.3;
+}
+
+@media (max-width:986px){
+    #visimisi{
+        display: block;
+        height: auto;
+    }
+    .visi{
+        width: 80%;
+        margin: 5%;
+    }
+}
+
+#pembiasaan{
+    padding: 5px;
+    background-color: rgba(25, 144, 248, 0.699);
+    color: aliceblue;
+    width: 20%;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 3%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media (max-width:986px){
+    #pembiasaan{
+        width: 40%;
+    }
+}
+
+#pembiasaansekolah{
+    width: 100%;
+    font-size: 34px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: auto;
+    margin-top: 2.5%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#penjelasan{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.pembiasaan{
+    width:calc(100%-2%);
+    height: auto;
+    padding: 4%;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:3%;
+    cursor: pointer;
+}
+
+.literasi{
+    height: 370px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.30);
+    margin: 2%;
+}
+
+.literasi:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.40);
+}
+
+.literasi img{
+    width: 100%;
+    height:60% ;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+    box-shadow: inset 0 -5px 12px rgba(0, 0, 0, 0.30);
+    opacity: 0.9;
+}
+
+.literasi p{
+    font-size: 12px;
+    opacity: 0.4;
+    margin-left: 4%;
+    width: 70%;
+    margin-top: -10px;
+}
+
+#Literasi{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 24px;
+    margin: 5%;
+    opacity: 0.6;
+    margin-top: 8px;
+}
+
+@media (max-width:986px){
+    .pembiasaan{
+        display: block;
+    }
+    .literasi{
+        margin-top : 7%;
+    }
+}
+
+#Ekstrakurikuler{
+    background-color: rgba(25, 144, 248, 0.699);
+    color: aliceblue;
+    width: 20%;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 3%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.ekstrakurikuler{
+    display: flex;
+    width: 100%;
+    background-color: rgba(240, 248, 255, 0.751);
+}
+
+.pramuka{
+    display: flex;
+    background-color: white;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.30);
+    padding: 12px;
+    border-radius: 12px;
+    width: 30%;
+    height: 110px;
+    margin: 18px;
+}
+
+.ekstrakurikuler :hover{
+    transform: translateY(-5px);
+}
+
+.foto{
+    width:70px ;
+    height: 70px;
+    margin: 2%;
+    margin-top: 4%;
+}
+
+.foto img{
+    width: 100%;
+    height: 100%;
+}
+
+.kete{
+    margin-top: 4%;
+    margin-left: 4%;
+}
+
+.kete p{
+    margin: 2px;
+}
+
+#taun{
+    opacity: 0.8;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    width: 100%;
+}
+
+#eskul{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 3px;
+    width: 70%;
+}
+
+#ketua{
+    margin-top: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: linear-gradient(to left ,orange,rgb(255, 183, 0));
+    padding: 2%;
+    color: white;
+    border-radius: 8px;
+    padding-left: 6%;
+        width: 130px;
+    height: 18px;
+}
+
+#ig{
+    width: 20px;
+    height: 20px;
+    margin: auto;
+    margin-left: 25%;
+    margin-top: 10px;
+}
+
+#ig img{
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width:986px){
+    .ekstrakurikuler{
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+    #taun{
+        width: 100%;
+    }
+    .kete{
+        width: 44%;
+    }
+    .pramuka{
+        width: 80%;
+        margin: auto;
+        margin-top: 10%;
+    }
+    #Ekstrakurikuler{
+        width: 40%;
+        height: 27px;
+        display: flex;
+        text-align: center;
+        align-items: center;
+    }
+    #ig{
+        width: 13px;
+        height: 13px;
+        margin-top: 15px;
+        margin-left: 35%;
+    }
+    .foto img{
+        width: 60px;
+        height: 60px;
+    }
+}
